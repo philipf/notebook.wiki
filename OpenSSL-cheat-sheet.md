@@ -1,5 +1,3 @@
-# Open SSL cheat sheet
-
 ## Simple encryption & decryption
 A quick way to encrypt a string by specifying a password.
 
