@@ -1,5 +1,3 @@
-# K8S Pods
-
 ## Sample Pod YAML
 
 ```
@@ -32,10 +30,12 @@ kubectl create <namespace>
 kubectl delete <namespace>
 ```
   
-# YAML definition:
+### YAML definition:
+See `namespace` section
+
 ```
 metadata:
-  name: my-ns-pod
+  name: my-pod
   namespace: my-namespace
   labels:
     app: myapp
