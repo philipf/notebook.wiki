@@ -9,3 +9,20 @@
 - [Service Accounts](https://github.com/philipf/notebook/wiki/K8s-Service-Accounts)
 - [Probes](https://github.com/philipf/notebook/wiki/K8s-Probes)
 
+## Various commands
+```bash
+kubectl logs <pod-name> -c <container-name>
+```
+
+```bash
+kubectl top nodes
+kubectl top pods
+
+kubectl get pods --all-namespaces
+
+# Update pod settings while running
+kubectl edit pod <pod-name> -n <namespace>
+
+# Export current spec without state, useful to make edits to pod when not allowed while running
+kubectl get pod <pod-name> -n <name-space> -o yaml --export
+```
