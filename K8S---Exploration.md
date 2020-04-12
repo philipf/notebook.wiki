@@ -16,7 +16,7 @@ or pods in the system namespace
 ### Get Nodes
 `kubectl get nodes`
 
-### For a <name> from the previous command
+### For a `<name>` from the previous command
 `kubectl get node <name>`  
 
 ### Output in **YAML**
