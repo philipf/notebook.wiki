@@ -40,6 +40,7 @@ Is a command line tool for controlling Kubernetes clusters
 ```
 sudo apt-get update
 sudo apt-get install -y docker-ce=18.06.1~ce~3-0~ubuntu kubelet=1.13.5-00 kubeadm=1.13.5-00 kubectl=1.13.5-00
+# Exclude these packages from updates
 sudo apt-mark hold docker-ce kubelet kubeadm kubectl
 ```
 
