@@ -38,7 +38,7 @@ Helps to install at k8s cluster
 
 Is a command line tool for controlling Kubernetes clusters
 
-```
+``` bash
 sudo apt-get update
 sudo apt-get install -y docker-ce=18.06.1~ce~3-0~ubuntu kubelet=1.13.5-00 kubeadm=1.13.5-00 kubectl=1.13.5-00
 # Exclude these packages from updates
@@ -49,14 +49,14 @@ sudo apt-mark hold docker-ce kubelet kubeadm kubectl
 Not sure why yet. According to:
 https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/#network-plugin-requirements
 
-```
+``` bash
 echo "net.bridge.bridge-nf-call-iptables=1" | sudo tee -a /etc/sysctl.conf
 sudo sysctl -p
 ```
 
 # On the Master
 ## Initialize the cluster with `kubeadm`
-```
+``` bash
 sudo kubeadm init --prod-network-cidr=10.244.0.0/16
 ```
 This produce a message such as:
@@ -68,7 +68,7 @@ Your Kubernetes master has initialized successfully!
 
 ## Install Flannel network:
 (I don't understand why yet)
-```
+``` bash
 kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/bc79dd1505b0c8681ece4de4c0d86c5cd2643275/Documentation/kube-flannel.yml
 ```
 ## On the Nodes
