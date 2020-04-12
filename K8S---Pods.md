@@ -31,7 +31,4 @@ kubectl get pods -n default
 kubectl create <namespace>
 kubectl delete <namespace>
 ```
-```
-
-```
   
