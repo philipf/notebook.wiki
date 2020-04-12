@@ -1,6 +1,6 @@
 ## Container port
 
-```
+``` yaml
 ...
 spec:
   containers:
@@ -26,7 +26,7 @@ data:
 
 Then from the referencing container:
 
-```
+``` yaml
 ...
 spec:
   containers:
@@ -42,7 +42,7 @@ spec:
 
 ### ConfigMap with a mounted volume
 
-```
+``` yaml
 apiVersion: v1
 kind: Pod
 metadata:
