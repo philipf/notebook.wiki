@@ -25,3 +25,9 @@ or pods in the system namespace
 
 ### Describe
 `kubectl describe <object-type> <object-name>`
+
+```
+kubectl logs <pod>
+kubectl exec <pod> -- <command>
+kubectl exec my-pod -- ls /etc/
+```
