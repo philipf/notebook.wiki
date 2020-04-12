@@ -41,6 +41,8 @@ spec:
 ```
 
 ### ConfigMap with a mounted volume
+
+```
 apiVersion: v1
 kind: Pod
 metadata:
@@ -57,3 +59,4 @@ spec:
     - name: config-volume
       configMap:
         name: my-config-map
+```
