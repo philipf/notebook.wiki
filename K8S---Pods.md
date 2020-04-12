@@ -1,0 +1,37 @@
+# K8S Pods
+
+## Sample Pod YAML
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: my-pod
+  labels:
+    app: myapp
+spec:
+  containers:
+  - name: myapp-container
+    image: busybox
+    command: ['sh', '-c', 'echo Hello Kubernetes! && sleep 3600']
+```
+
+## Commands
+```
+kubectl create -f my-pod.yml
+kubectl apply -f my-pod.yml
+kubectl edit pod my-pod
+kubectl delete pod my-pod
+```
+
+## Namespaces
+```
+kubectl get namespaces
+kubectl get pods -n default
+kubectl create <namespace>
+kubectl delete <namespace>
+```
+```
+
+```
+  
