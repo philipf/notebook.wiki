@@ -13,7 +13,7 @@ spec:
 
 ## Config Map
 The <metadata-name> is important as other containers will use this as a reference
-```
+``` yaml
 apiVersion: v1
 metadata:
   name: <metadata-name>
