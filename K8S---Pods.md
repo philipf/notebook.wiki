@@ -32,3 +32,11 @@ kubectl create <namespace>
 kubectl delete <namespace>
 ```
   
+# YAML definition:
+```
+metadata:
+  name: my-ns-pod
+  namespace: my-namespace
+  labels:
+    app: myapp
+```
