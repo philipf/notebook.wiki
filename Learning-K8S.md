@@ -19,8 +19,9 @@ EOF
 ```
 
 ## 2. Install Package
-The following packages are required and needs to be installed.
-A package manager like apt install can work.
+The following packages are required and needs to be installed on the **Master** and **Nodes** 
+A package manager like `apt` install can work.
+
 The version should match the other k8s packages.
 
 ### docker-ce
@@ -52,3 +53,41 @@ https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/networ
 echo "net.bridge.bridge-nf-call-iptables=1" | sudo tee -a /etc/sysctl.conf
 sudo sysctl -p
 ```
+
+# On the Master
+## Initialize the cluster with `kubeadm`
+```
+sudo kubeadm init --prod-network-cidr=10.244.0.0/16
+```
+This produce a message such as:
+```
+Your Kubernetes master has initialized successfully!
+...
+...
+```
+
+## Install Flannel network:
+(I don't understand why yet)
+```
+kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/bc79dd1505b0c8681ece4de4c0d86c5cd2643275/Documentation/kube-flannel.yml
+```
+## On the Nodes
+Follow these instructions and copy the `kubeadm join ` command and run on every node
+
+
+## Verify the configuration
+On the Master
+`kubectl get nodes`
+
+It should show something like this (for 1 Master and 2 Nodes)
+```
+ubuntu@ip-172-31-24-255:~$ kubectl get nodes
+NAME               STATUS   ROLES    AGE   VERSION
+ip-172-31-20-139   Ready    <none>   69s   v1.13.5
+ip-172-31-24-255   Ready    master   26m   v1.13.5
+ip-172-31-28-23    Ready    <none>   79s   v1.13.5
+```
+
+
+
+
