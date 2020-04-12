@@ -7,4 +7,5 @@
 - [Secrets](https://github.com/philipf/notebook/wiki/K8s-Secrets)
 - [Resource limits](https://github.com/philipf/notebook/wiki/K8s-Resources-Limits)
 - [Service Accounts](https://github.com/philipf/notebook/wiki/K8s-Service-Accounts)
+- [Probes](https://github.com/philipf/notebook/wiki/K8s-Probes)
 
