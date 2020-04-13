@@ -9,6 +9,7 @@
 - [Service Accounts](https://github.com/philipf/notebook/wiki/K8s-Service-Accounts)
 - [Probes](https://github.com/philipf/notebook/wiki/K8s-Probes)
 - [Labels and Annotations](https://github.com/philipf/notebook/wiki/K8s-Labels-and-Annotations)
+- [Deployments](https://github.com/philipf/notebook/wiki/K8s-Deployments)
 
 ## Various commands
 ```bash
