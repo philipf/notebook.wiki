@@ -12,6 +12,7 @@
 - [Deployments](https://github.com/philipf/notebook/wiki/K8s-Deployments)
 - [Rolling Updates and Rollbacks](https://github.com/philipf/notebook/wiki/K8s-Rolling-Updates-and-Rollbacks)
 - [Services](https://github.com/philipf/notebook/wiki/K8s-Services)
+- [Volumes](https://github.com/philipf/notebook/wiki/K8s-Volumes)
 
 ## Code completion
 ```bash
