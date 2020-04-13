@@ -11,6 +11,7 @@
 - [Labels and Annotations](https://github.com/philipf/notebook/wiki/K8s-Labels-and-Annotations)
 - [Deployments](https://github.com/philipf/notebook/wiki/K8s-Deployments)
 - [Rolling Updates and Rollbacks](https://github.com/philipf/notebook/wiki/K8s-Rolling-Updates-and-Rollbacks)
+- [Services](https://github.com/philipf/notebook/wiki/K8s-Services)
 
 ## Code completion
 ```bash
