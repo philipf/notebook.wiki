@@ -21,6 +21,9 @@ alias k=kubectl
 complete -F __start_kubectl k
 ```
 
+https://kubernetes.io/docs/reference/kubectl/cheatsheet/
+
+
 ## Various commands
 ```bash
 kubectl logs <pod-name> -c <container-name>
