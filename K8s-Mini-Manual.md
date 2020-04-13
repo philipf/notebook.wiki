@@ -8,6 +8,7 @@
 - [Resource limits](https://github.com/philipf/notebook/wiki/K8s-Resources-Limits)
 - [Service Accounts](https://github.com/philipf/notebook/wiki/K8s-Service-Accounts)
 - [Probes](https://github.com/philipf/notebook/wiki/K8s-Probes)
+- [Labels and Annotations](https://github.com/philipf/notebook/wiki/K8s-Labels-and-Annotations)
 
 ## Various commands
 ```bash
