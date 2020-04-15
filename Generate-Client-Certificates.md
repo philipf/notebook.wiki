@@ -17,3 +17,7 @@ New-SelfSignedCertificate -Type Custom -DnsName myclient.notnot.ninja -KeySpec S
 -CertStoreLocation "Cert:\CurrentUser\My" `
 -Signer $cert -TextExtension @("2.5.29.37={text}1.3.6.1.5.5.7.3.2")
 ```
+
+## Export Certificates
+
+https://docs.microsoft.com/en-us/azure/vpn-gateway/vpn-gateway-certificates-point-to-site
