@@ -1,6 +1,7 @@
 ## Cheat sheets
 * [Open SSL](https://github.com/philipf/notebook/wiki/OpenSSL-cheat-sheet)
-* [Azure Functions](https://github.com/philipf/notebook/wiki/Azure-Functions)
+* [Develop Azure Functions Locally](https://github.com/philipf/notebook/wiki/Develop-Azure-Functions-Locally)
+* [Generate Client Certificates](https://github.com/philipf/notebook/wiki/Generate-Client-Certificates)
 
 ## Mini manual
 * [Kubernetes Introduction](https://github.com/philipf/notebook/wiki/K8s-Mini-Manual)
