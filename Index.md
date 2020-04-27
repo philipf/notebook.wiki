@@ -6,4 +6,7 @@
 ## Mini manual
 * [Kubernetes Introduction](https://github.com/philipf/notebook/wiki/K8s-Mini-Manual)
 
+## Machine setup
+* [WSL](https://github.com/philipf/notebook/wiki/WSL-setup)
+
 
