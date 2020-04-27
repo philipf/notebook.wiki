@@ -1,6 +1,6 @@
 Access Docker host on Docker for Windows
 
-```
+```bash
 # Run this from your regular terminal on Windows / MacOS:
 docker container run --rm -it -v /:/host alpine
 
