@@ -27,17 +27,19 @@ https://blog.setapp.pl/sonarqube_introduction
    ```
 
 2. Create a project in SonarQube
+
     Create a project and generate a token.
 
 3. Build the project
 
     Setup script variables:
 
-```bash
-projectName=<your-project-key>
-logintoken=<your-token>
-url=http://localhost:9090
-```
+    ```bash
+    projectName=<your-project-key>
+    logintoken=<your-token>
+    url=http://localhost:9090
+    ```
+
 ### .NET Core example
 
 ```bash
