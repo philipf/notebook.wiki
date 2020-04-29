@@ -6,7 +6,7 @@
 ## Mini manual
 * [Kubernetes Introduction](https://github.com/philipf/notebook/wiki/K8s-Mini-Manual)
 * [Install WebProtege](https://github.com/philipf/notebook/wiki/Install-WebProtege)
-* [Install Sonarcube](] 
+* [Install Sonarcube](https://github.com/philipf/notebook/wiki/SonarQube)
 
 ## Machine setup
 * [WSL](https://github.com/philipf/notebook/wiki/WSL-setup)
