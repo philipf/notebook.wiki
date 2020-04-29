@@ -36,3 +36,16 @@ sq apt-get install dotnet-sdk-3.1 -y
 ```
 
 
+### Client machine
+
+```bash
+sudo apt-get install openjdk-8-JRE
+
+dotnet tool install --global dotnet-sonarscanner
+export PATH="$PATH:$HOME/.dotnet/tools"
+
+
+dotnet sonarscanner begin /k:"GlobalKey" /d:sonar.host.url="http://localhost:9090" /d:sonar.login="75e8f7b1eeba5054cc29a83e38877ffea06fb3fd"
+dotnetbuild
+dotnet sonarscanner end /d:sonar.login="75e8f7b1eeba5054cc29a83e38877ffea06fb3fd"
+```
