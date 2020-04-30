@@ -4,6 +4,6 @@
 ```C#
 var managedIdentityId = "<guid Id of MID">;
 
-var azureServiceTokenProvider = new AzureServiceTokenProvider("RunAs=App;AppId={managedIdentityId}");
-var keyVaultClient = new KeyVaultClient(new KeyVaultClient.AuthenticationCallback(azureServiceTokenProvider.KeyVaultTokenCallback));
+var tokenProvider = new AzureServiceTokenProvider("RunAs=App;AppId={managedIdentityId}");
+var kvc = new KeyVaultClient(new KeyVaultClient.AuthenticationCallback(tokenProvider.KeyVaultTokenCallback));
 ```
