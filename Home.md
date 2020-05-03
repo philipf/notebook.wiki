@@ -2,6 +2,7 @@
 * [Open SSL](https://github.com/philipf/notebook/wiki/OpenSSL-cheat-sheet)
 * [Develop Azure Functions Locally](https://github.com/philipf/notebook/wiki/Develop-Azure-Functions-Locally)
 * [Generate Client Certificates](https://github.com/philipf/notebook/wiki/Generate-Client-Certificates)
+* [AWK](https://github.com/philipf/notebook/wiki/WSL-setup-for-ZSH)
 
 ## Mini manual
 * [Kubernetes Introduction](https://github.com/philipf/notebook/wiki/K8s-Mini-Manual)
@@ -9,6 +10,6 @@
 * [Install SonarQube](https://github.com/philipf/notebook/wiki/SonarQube)
 
 ## Machine setup
-* [WSL](https://github.com/philipf/notebook/wiki/WSL-setup)
+* [WSL](https://github.com/philipf/notebook/wiki/WSL-setup-for-ZSH)
 
 
