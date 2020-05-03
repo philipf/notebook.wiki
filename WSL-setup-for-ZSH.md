@@ -28,3 +28,7 @@ Commands:
 ```cmd
 set "PATH=%ConEmuBaseDirShort%\wsl;%PATH%" & %ConEmuBaseDirShort%\conemu-cyg-64.exe --wsl -C~ -cur_console:pnm:/mnt -t zsh -l
 ```
+
+```cmd
+mklink /h c:\users\philipf\AppData\Local\packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalCache\settings.json c:\users\philipf\Dropbox\WindowsTerminal\settings.json
+```
