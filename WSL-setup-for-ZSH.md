@@ -30,5 +30,5 @@ set "PATH=%ConEmuBaseDirShort%\wsl;%PATH%" & %ConEmuBaseDirShort%\conemu-cyg-64.
 ```
 
 ```cmd
-mklink /h %LOCALAPPDATA%\packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalCache\settings.json %HOMEDRIVE%%HOMEPATH%\Dropbox\WindowsTerminal\settings.json
+mklink /h %LOCALAPPDATA%\packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json %HOMEDRIVE%%HOMEPATH%\Dropbox\WindowsTerminal\settings.json
 ```
