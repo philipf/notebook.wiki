@@ -80,3 +80,6 @@ ENV PATH="${PATH}:/home/jovyan/.dotnet/tools"
 RUN dotnet try jupyter install
 
 ```
+
+### XPlotly
+https://ewinnington.github.io/posts/jupyter-tips-csharp
