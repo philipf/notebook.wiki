@@ -1,4 +1,3 @@
-# timetrap
 
 https://github.com/samg/timetrap
 
