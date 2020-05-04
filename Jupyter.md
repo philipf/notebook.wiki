@@ -47,3 +47,36 @@ Available kernels:
   .net-fsharp    /home/jovyan/.local/share/jupyter/kernels/.net-fsharp
   python3        /opt/conda/share/jupyter/kernels/python3
 ```
+
+
+## Docker steps
+
+### sudoers.txt
+
+```
+root ALL=(ALL) ALL
+jovyan ALL=(ALL) NOPASSWD: ALL
+Defaults    env_reset
+Defaults    secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+```
+
+### Dockerfile
+```
+FROM jupyter/tensorflow-notebook
+
+USER root
+ADD /sudoers.txt /etc/sudoers
+RUN chmod 440 /etc/sudoers
+USER jovyan
+
+RUN wget https://packages.microsoft.com/config/ubuntu/19.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+RUN sudo dpkg -i packages-microsoft-prod.deb
+RUN sudo apt-get update
+RUN sudo apt-get -y install apt-transport-https
+RUN sudo apt-get update
+RUN sudo apt-get -y install dotnet-sdk-3.1
+RUN dotnet tool install --global dotnet-try
+ENV PATH="${PATH}:/home/jovyan/.dotnet/tools"
+RUN dotnet try jupyter install
+
+```
