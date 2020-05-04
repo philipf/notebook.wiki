@@ -9,11 +9,12 @@ gem environment
 ```
 
 
-Supress:
+Suppress:
 
 Insecure world writable
 
 
-
+``` bash
 #!/bin/bash
 (ruby.orig "$@" 3>&1 1>&2 2>&3 | grep -v 'Insecure world writable dir'; exit ${PIPESTATUS[0]}) 3>&1 1>&2 2>&3
+```
