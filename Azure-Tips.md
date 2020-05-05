@@ -9,7 +9,9 @@ var kvc = new KeyVaultClient(new KeyVaultClient.AuthenticationCallback(tokenProv
 ```
 ### Service Bus with Managed Identity
 
-`Endpoint=sb://sb-sandpit-dev.servicebus.windows.net/;Authentication=Managed Identity;`
+```
+Endpoint=sb://sb-sandpit-dev.servicebus.windows.net/;Authentication=Managed Identity;
+```
 
 ### Get Token from AZ CLI
 
