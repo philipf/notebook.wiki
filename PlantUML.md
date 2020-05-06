@@ -19,9 +19,8 @@
     ```
 
    At the time of writing this document, WSL wasn't completely supported:
-   ```
    https://github.com/qjebbs/vscode-plantuml/issues/304
-   ```
+
 
 
 ## Get Started
