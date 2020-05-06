@@ -10,9 +10,10 @@
 * [Kubernetes Introduction](https://github.com/philipf/notebook/wiki/K8s-Mini-Manual)
 * [Install WebProtege](https://github.com/philipf/notebook/wiki/Install-WebProtege)
 * [Install SonarQube](https://github.com/philipf/notebook/wiki/SonarQube)
+* [PlantUml](https://github.com/philipf/notebook/wiki/PlantUML)
 
 ## Machine setup
 * [WSL](https://github.com/philipf/notebook/wiki/WSL-setup-for-ZSH)
-* [PlantUml](https://github.com/philipf/notebook/wiki/PlantUML)
-* [WebProtege](https://github.com/philipf/notebook/wiki/Web Protege)
+
+
 
