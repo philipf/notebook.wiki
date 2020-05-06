@@ -13,5 +13,6 @@
 
 ## Machine setup
 * [WSL](https://github.com/philipf/notebook/wiki/WSL-setup-for-ZSH)
-
+* [PlantUml](https://github.com/philipf/notebook/wiki/PlantUML)
+* [WebProtege](https://github.com/philipf/notebook/wiki/Web Protege)
 
