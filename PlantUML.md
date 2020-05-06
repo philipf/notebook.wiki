@@ -39,3 +39,5 @@ Logging -> FakeLoggingFunc
 FakeLoggingFunc -> "Table Storage"
 @enduml
 ```
+
+PDF Guide:  http://plantuml.com/guide
