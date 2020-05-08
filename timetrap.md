@@ -7,6 +7,9 @@ https://github.com/samg/timetrap
 sudo apt install ruby-full
 sudo apt install libsqlite3-dev
 sudo gem install timetrap
+
+ln Dropbox/timetrap/.timetrap.db .timetrap.db
+
 ```
 
 ```
