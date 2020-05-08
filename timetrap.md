@@ -11,16 +11,22 @@ sudo gem install timetrap
 ln Dropbox/timetrap/.timetrap.db .timetrap.db
 
 ```
+## Enable auto completion
 
+Find location of completion files
+Use `gem environment` to find gems path.\
+Should be something like: `/var/lib/gems/2.7.0/gems/timetrap-1.15.2/completions/zsh`
+
+Add to `.zshrc`:
+
+```zsh
+fpath=(/var/lib/gems/2.7.0/gems/timetrap-1.15.2/completions/zsh $fpath)
+
+autoload -Uz compinit
+compinit
 ```
-gem environment
-```
 
-
-Suppress:
-
-Insecure world writable
-
+## Suppress: Insecure world writable on WSL
 
 ``` bash
 #!/bin/bash
