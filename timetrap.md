@@ -3,6 +3,12 @@ https://github.com/samg/timetrap
 
 ## Installation
 
+```bash
+sudo apt install ruby-full
+sudo apt install libsqlite3-dev
+sudo gem install timetrap
+```
+
 ```
 gem environment
 ```
