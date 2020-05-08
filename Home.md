@@ -11,6 +11,7 @@
 
 ## Machine setup
 * [WSL](https://github.com/philipf/notebook/wiki/WSL-setup-for-ZSH)
+* [Setup scripts](https://github.com/philipf/notebook/wiki/Setup-Scripts)
 
 ## Azure
 * [Azure tips](https://github.com/philipf/notebook/wiki/Azure-Tips)
