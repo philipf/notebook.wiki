@@ -19,6 +19,12 @@ Should be something like: `/var/lib/gems/2.7.0/gems/timetrap-1.15.2/completions/
 
 Add to `.zshrc`:
 
+## Aliases
+
+```bash
+alias td='t today all -v'
+```
+
 ```zsh
 fpath=(/var/lib/gems/2.7.0/gems/timetrap-1.15.2/completions/zsh $fpath)
 
