@@ -42,3 +42,6 @@ FakeLoggingFunc -> "Table Storage"
 ### Tips
 - PDF Guide:  http://plantuml.com/guide
 - Embed in Markdown: https://gist.github.com/noamtamim/f11982b28602bd7e604c233fbe9d910f
+
+#### Related
+- https://github.com/RicardoNiepel/C4-PlantUML
