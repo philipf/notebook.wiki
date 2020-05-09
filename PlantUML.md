@@ -46,3 +46,4 @@ FakeLoggingFunc -> "Table Storage"
 #### Related
 - https://github.com/RicardoNiepel/C4-PlantUML
 - https://github.com/RicardoNiepel/Azure-PlantUML
+- https://c4model.com/
