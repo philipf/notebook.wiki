@@ -63,3 +63,6 @@ http://localhost:5000/#application/settings
 ### Sample OWL
 
 http://protege.stanford.edu/ontologies/pizza/pizza.owl
+
+### OWL primer 
+https://www.w3.org/TR/owl2-primer/
