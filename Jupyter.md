@@ -3,17 +3,17 @@
 
 ## Tensorflow image
 ```
-docker run -t jupyter -p 8888:8888 jupyter/tensorflow-notebook
+docker run -p 8888:8888 jupyter/tensorflow-notebook
 ```
 
 ## Tensorflow image with volume mounting
 ```
-docker run -t jupyter --rm -p 8888:8888 -v "$PWD":/home/jovyan/work jupyter/tensorflow-notebook
+docker run --rm -p 8888:8888 -v "$PWD":/home/jovyan/work jupyter/tensorflow-notebook
 ```
 
 ## R-notebook image with volume mounting
 ```
-docker run -t jupyter --rm -p 8888:8888 -v "$PWD":/home/jovyan/work jupyter/r-notebook
+docker run --rm -p 8888:8888 -v "$PWD":/home/jovyan/work jupyter/r-notebook
 ```
 
 
