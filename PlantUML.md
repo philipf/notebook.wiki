@@ -23,9 +23,9 @@
 
 
 
-## Get Started
+## Getting Started
 
-Sample input:
+### Sequence diagram:
 
 ```
 @startuml
@@ -38,12 +38,38 @@ Logging -> FakeLoggingFunc
 FakeLoggingFunc -> "Table Storage"
 @enduml
 ```
+### C4 - Context Diagram
+```
+@startuml
+!include <c4/C4_Context.puml>  
 
-### Tips
+'ref http://plantuml.com/stdlib
+!include <office/Users/user.puml>
+!include <office/Users/mobile_user.puml>
+
+LAYOUT_WITH_LEGEND()
+
+title System Context diagram for Internet Banking System
+
+Person(customer  , Customer , "<$user> <$mobile_user>\n A customer of the bank, with personal bank accounts" )
+
+System(banking_system, "Internet Banking System", "Allows customers to view information about their bank accounts, and make payments.")
+
+System_Ext(mail_system, "E-mail system", "The internal Microsoft Exchange e-mail system.")
+System_Ext(mainframe, "Mainframe Banking System", "Stores all of the core banking information about customers, accounts, transactions, etc.")
+
+Rel(customer, banking_system, "Uses")
+Rel_Back(customer, mail_system, "Sends e-mails to")
+Rel_Neighbor(banking_system, mail_system, "Sends e-mails", "SMTP")
+Rel(banking_system, mainframe, "Uses")
+@enduml
+```
+
+## Tips
 - PDF Guide:  http://plantuml.com/guide
 - Embed in Markdown: https://gist.github.com/noamtamim/f11982b28602bd7e604c233fbe9d910f
 
-#### Related
+### Related
 - https://crashedmind.github.io/PlantUMLHitchhikersGuide/
 - https://github.com/RicardoNiepel/C4-PlantUML
 - https://github.com/RicardoNiepel/Azure-PlantUML
