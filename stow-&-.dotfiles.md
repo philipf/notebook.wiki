@@ -13,5 +13,5 @@ stow --adopt -vnt ~ *
 
 ### Actual run
 ```bash
-stow --adopt -vnt ~ *
+stow --adopt -vt ~ *
 ```
