@@ -1,6 +1,8 @@
 ## Install stow
 ```bash
 sudo apt install stow
+
+git clone git@github.com:philipf/.dotfiles.git
 ```
 
 ## Adopt (first run)
