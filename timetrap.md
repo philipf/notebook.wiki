@@ -8,7 +8,7 @@ sudo apt install ruby-full
 sudo apt install sqlite3 libsqlite3-dev
 sudo gem install timetrap
 
-ln Dropbox/timetrap/.timetrap.db .timetrap.db
+ln -s /c/home/philipf/Dropbox/timetrap/.timetrap.db ~/.timetrap.db
 
 ```
 ## Enable auto completion
