@@ -1,5 +1,6 @@
 ## General
 ```bash
+sudo apt install zsh
 chsh -s $(which zsh)
 ```
 
@@ -10,6 +11,11 @@ https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-fla
 
 ## Oh-my-zsh
 https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/UbuntuMono
+
+## Windows Terminal
+```cmd
+mklink /h %LOCALAPPDATA%\packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json %HOMEDRIVE%%HOMEPATH%\Dropbox\WindowsTerminal\settings.json
+```
 
 
 ## Cmder 
@@ -31,8 +37,4 @@ Task parameters:
 Commands:
 ```cmd
 set "PATH=%ConEmuBaseDirShort%\wsl;%PATH%" & %ConEmuBaseDirShort%\conemu-cyg-64.exe --wsl -C~ -cur_console:pnm:/mnt -t zsh -l
-```
-
-```cmd
-mklink /h %LOCALAPPDATA%\packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json %HOMEDRIVE%%HOMEPATH%\Dropbox\WindowsTerminal\settings.json
 ```
