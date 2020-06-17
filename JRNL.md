@@ -25,3 +25,10 @@ Install JRNL
 ```bash
 pipx install jrnl
 ```
+
+## Configure
+In `~/.zshrc`
+
+```bash
+export XDG_CONFIG_HOME=/c/Users/philipf/Dropbox/jrnl
+````
