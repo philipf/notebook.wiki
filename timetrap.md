@@ -10,6 +10,10 @@ sudo gem install timetrap
 
 ln -s /c/Users/philipf/Dropbox/timetrap/.timetrap.db ~/.timetrap.db
 
+
+## Install formatters (optional)
+git clone git://github.com/samg/timetrap_formatters ~/.timetrap
+
 ```
 ## Enable auto completion
 
