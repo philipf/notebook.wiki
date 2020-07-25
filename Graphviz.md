@@ -1,4 +1,8 @@
+Install
 
+```bash
+sudo apt install graphviz
+```
 
 ## Useful links
 - [Pocket Reference](https://graphs.grevian.org/)
