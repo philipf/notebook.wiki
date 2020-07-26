@@ -23,7 +23,8 @@ Init gradle
 mkdir myproj
 cd myproj
 gradle init
-// select basic and groovy
+# select basic and groovy
+```
 
 Basic gradle configuration script:
 
