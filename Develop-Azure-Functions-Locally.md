@@ -16,6 +16,7 @@ dotnet add package Microsoft.Azure.Functions.Extensions --version 1.0.0
 ```
 func init
 func new
+func start --build
 
 # Publish to <app-name>.azurewebsites.net
 func azure functionapp publish <app-name>
