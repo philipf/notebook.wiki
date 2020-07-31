@@ -9,7 +9,7 @@ This should set the Internal Switch's IP to 192.168.137.1
 sudo vim /etc/netplan/00-installer-config.yaml
 ```
 Update file
-```json
+```yaml
 # This is the network config written by 'subiquity'
 network:
   ethernets:
