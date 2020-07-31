@@ -25,4 +25,4 @@ network:
 4. Apply changes:
 ```bash
 sudo netplan apply
-``
+```
