@@ -26,3 +26,8 @@ network:
 ```bash
 sudo netplan apply
 ```
+
+## Additional notes
+Enable IP forwarding in Windows 10
+
+https://support.tetcos.com/support/solutions/articles/14000098272-how-to-enable-ip-forwarding-in-windows-to-perform-emulation-using-netsim-
