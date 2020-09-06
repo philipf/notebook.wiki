@@ -38,3 +38,15 @@ Commands:
 ```cmd
 set "PATH=%ConEmuBaseDirShort%\wsl;%PATH%" & %ConEmuBaseDirShort%\conemu-cyg-64.exe --wsl -C~ -cur_console:pnm:/mnt -t zsh -l
 ```
+
+
+
+### Max memory and other settings
+
+https://github.com/microsoft/WSL/issues/4166
+
+https://medium.com/@lewwybogus/how-to-stop-wsl2-from-hogging-all-your-ram-with-docker-d7846b9c5b37
+
+https://docs.microsoft.com/en-us/windows/wsl/release-notes#build-18945
+
+
