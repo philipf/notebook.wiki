@@ -60,4 +60,16 @@ Useful commands
 `Write-Output` using double quotes will use string interpolation
 		
 
+## Networking
 
+### Change DNS servers
+
+Run as Admin:
+
+```powershell
+Get-NetAdapter
+Get-DnsClientServerAddress -InterfaceIndex 8
+Set-DnsClientServerAddress -InterfaceIndex 8 -ServerAddresses 1.1.1.1
+Set-DnsClientServerAddress -InterfaceIndex 8 -ResetServerAddresses
+```
+```
