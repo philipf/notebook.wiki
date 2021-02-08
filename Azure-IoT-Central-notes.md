@@ -12,4 +12,5 @@ cp /c/dev/azure/azure-iot-sdk-c/tools/CACertificates/*.sh .
 chmod 700 certGen.sh
 ./certGen.sh create_root_and_intermediate
 ./certGen.sh create_verification_certificate <verification code from portal>
+cd ./certs && cat new-device.cert.pem azure-iot-test-only.intermediate.cert.pem azure-iot-test-only.root.ca.cert.pem > new-device-full-chain.cert.pem
 ```
