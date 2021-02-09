@@ -72,8 +72,6 @@ Get-DnsClientServerAddress -InterfaceIndex 8
 Set-DnsClientServerAddress -InterfaceIndex 8 -ServerAddresses 1.1.1.1
 Set-DnsClientServerAddress -InterfaceIndex 8 -ResetServerAddresses
 ```
-```
-
 
 
 ```powershell
