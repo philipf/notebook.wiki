@@ -22,3 +22,13 @@ az account get-access-token --resource https://vault.azure.net
 See resource endpoints here:
 
 https://docs.microsoft.com/en-us/azure/active-directory/managed-identities-azure-resources/services-support-managed-identities
+
+
+
+### Azure SQL
+
+List available service objectives
+
+```
+az sql db list-editions -l australiaeast -o table
+```
