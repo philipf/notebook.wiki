@@ -9,6 +9,11 @@ var kvc = new KeyVaultClient(new KeyVaultClient.AuthenticationCallback(tokenProv
 ```
 ### Service Bus with Managed Identity
 
+Order of credential usage:
+
+https://github.com/Azure/azure-sdk-for-net/blob/master/sdk/identity/Azure.Identity/README.md#defaultazurecredential
+
+
 ```
 Endpoint=sb://sb-sandpit-dev.servicebus.windows.net/;Authentication=Managed Identity;
 ```
