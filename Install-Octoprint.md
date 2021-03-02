@@ -4,6 +4,7 @@
 cd ~
 mkdir octoprint
 cd octoprint/
+touch docker-compose.yml
 ```
 
 ## Compose file
@@ -45,6 +46,9 @@ services:
   #    - TZ=America/Chicago
   #  volumes:
   #    - octoprint:/octoprint
+
+volumes:
+  octoprint:
 ```
 
 ## Run
