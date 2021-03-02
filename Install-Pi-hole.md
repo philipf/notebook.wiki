@@ -1,6 +1,10 @@
 ## Configure network
 sudo vim /etc/network/interfaces.d
-cat /etc/resolv.conf
+
+Bottom of /etc/dhcpcd.conf 
+```
+static domain_name_servers=208.67.222.222 208.67.220.220
+```
 
 ## Install Docker
 ```bash
