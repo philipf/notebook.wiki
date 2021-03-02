@@ -15,7 +15,7 @@ docker-compose up --detach
 cd ~
 mkdir pi-hole
 cd pi-hole/
-curl https://gist.githubusercontent.com/philipf/af1951f5692e8d8d43d0fb3486fe8f08/raw/315be77c408ba5efe96c4d45059fa14d04b730c0/docker-compose.yml -O docker-compose.yml
+curl https://gist.githubusercontent.com/philipf/af1951f5692e8d8d43d0fb3486fe8f08/raw/89998b79c6d3253ad028f3d1b0eba25cecef1b7d/docker-compose.yml -O docker-compose.yml
 
 ```
 
