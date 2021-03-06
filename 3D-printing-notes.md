@@ -28,3 +28,13 @@ Size: Need a 40 x 10 mm
 Voltage: 24V
 
 The part cooling fan
+
+
+## Bed leveling
+
+```
+G0 X74 Y31 ;Move to LF
+G0 X235 Y31 ;Move to RF
+G0 X235 Y206; Move to RB
+G0 X74 Y206; Move to LB, base
+```
