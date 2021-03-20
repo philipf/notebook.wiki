@@ -1,3 +1,18 @@
+Install on a Raspberry 4 B
+
+## Install Docker:
+```
+curl -fsSL https://get.docker.com -o get-docker.sh
+sudo sh get-docker.sh
+sudo usermod -aG docker pi
+```
+
+Log out/in
+```
+docker version
+docker ps
+```
+
 ## Configure network
 sudo vim /etc/network/interfaces.d
 
