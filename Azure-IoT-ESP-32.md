@@ -26,3 +26,7 @@ make menuconfig
 make
 make flash monitor
 ```
+5. Login again, after fixing `/mnt/C/*` path
+```
+source ~/ESP-Samples/install-script/esp-set-devenv.sh
+```
