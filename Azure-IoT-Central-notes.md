@@ -1,4 +1,14 @@
+# Get IoT Hub connection string
 
+https://github.com/Azure/dps-keygen
+
+
+```
+npm i -g dps-keygen
+dps-keygen -di:<device-id> -si:<scope-id> -mk:<master-key>
+```
+
+# X.509 certificate generation
 
 ``` bash
 https://github.com/Azure/azure-iot-sdk-c/blob/master/tools/CACertificates/CACertificateOverview.md
