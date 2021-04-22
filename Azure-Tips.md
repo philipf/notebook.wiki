@@ -37,3 +37,7 @@ List available service objectives
 ```
 az sql db list-editions -l australiaeast -o table
 ```
+
+
+### Debug .NET Core WebApp
+`ASPNETCORE_DETAILEDERRORS = true`
