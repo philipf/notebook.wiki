@@ -10,7 +10,7 @@
 - Azure DevOps Snippets
 
 ## Run
-`Set-VSTeamAccount -Account <account> -PersonalAccessToken <personalAccessToken>
+`Set-VSTeamAccount -Account <account> -PersonalAccessToken <personalAccessToken>`
 `Test-VSTeamYamlPipeline -PipelineId 1 -FilePath .\azure-pipelines.yml -ProjectName PepDeploy`
 
 
