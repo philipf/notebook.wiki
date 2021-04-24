@@ -24,3 +24,4 @@ ADO → User Setting → Personal Access Tokens
 ## Reference:
 - https://github.com/microsoft/azure-pipelines-tasks
 - https://prcode.co.uk/2021/02/17/testing-azure-devops-pipelines-locally/
+- https://methodsandpractices.github.io/vsteam-docs/docs/modules/vsteam/commands/Test-VSTeamYamlPipeline/
