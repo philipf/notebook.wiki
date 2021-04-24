@@ -10,7 +10,14 @@
 - Azure DevOps Snippets
 
 ## Run
+Find <account> in `https://dev.azure.com/<account/`
+
+Personal Access Token generated from:
+
+ADO → User Setting → Personal Access Tokens
+
 `Set-VSTeamAccount -Account <account> -PersonalAccessToken <personalAccessToken>`
+
 `Test-VSTeamYamlPipeline -PipelineId 1 -FilePath .\azure-pipelines.yml -ProjectName PepDeploy`
 
 
