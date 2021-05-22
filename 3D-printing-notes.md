@@ -53,6 +53,11 @@ E    |          3.6 mm       |     45 mm/sec    |        0       mm      | 40 mm
 
 F    |          3.6 mm       |     55 mm/sec    |        0       mm      | 40 mm/sec       |  0 mm
 
+With Winsinn extruder
+
+F    |          4.2 mm       |     55 mm/sec    |        0       mm      | 40 mm/sec       |  0 mm
+
+
 
 
 ## BL touch
