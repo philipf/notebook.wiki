@@ -1,6 +1,10 @@
 Login using device login with browser
 ```cmd
-Login-AzAccount
+Connect-AzAccount
+```
+or in one go
+```
+Connect-AzAccount -Tenant $TenancyId -Subscription $Subscription
 ```
 
 List all Azure subscriptions to be used by `Set-AzContext`
