@@ -1,5 +1,7 @@
 # Installation
 
+All information here: https://ohmyposh.dev/
+
 ## Install Nerdfonts
 
 https://github.com/ryanoasis/nerd-fonts/releases/
