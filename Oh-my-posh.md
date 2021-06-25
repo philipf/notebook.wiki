@@ -3,7 +3,9 @@
 All information here: https://ohmyposh.dev/
 
 ## Install Nerdfonts
+Download Meslo font: https://github.com/ryanoasis/nerd-fonts/releases/download/v2.1.0/Meslo.zip
 
+See latest versions here:
 https://github.com/ryanoasis/nerd-fonts/releases/
 
 ## Update Console font
