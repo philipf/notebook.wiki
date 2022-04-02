@@ -21,3 +21,13 @@ func start --build
 # Publish to <app-name>.azurewebsites.net
 func azure functionapp publish <app-name>
 ```
+
+
+
+## Settings
+
+```
+func azure functionapp fetch-app-settings <func-name> --output-file local.settings.json
+func settings decrypt
+
+```
